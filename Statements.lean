@@ -143,3 +143,75 @@ to verify zero `sorry`s and standard Lean 4 axioms only (`[propext, Classical.ch
 
 #check @ReduceIt.ApexThreshold.h4Map_planar
 #print axioms ReduceIt.ApexThreshold.h4Map_planar
+
+-- C_3 □ C_q Exact Dichotomy (q ∈ {3,4,5} reducible vs q ≥ 6 irreducible)
+#check @ReduceIt.c3xcq_dichotomy
+#print axioms ReduceIt.c3xcq_dichotomy
+
+-- Kennelly Cube-Recurrence & Exact-Integer PureCubeZipper
+#check @ReduceIt.KennellyCube.delta_to_wye_cube_invariant
+#print axioms ReduceIt.KennellyCube.delta_to_wye_cube_invariant
+
+#check @ReduceIt.KennellyCube.wye_to_delta_cube_invariant
+#print axioms ReduceIt.KennellyCube.wye_to_delta_cube_invariant
+
+#check @ReduceIt.KennellyCube.tau_bitlength_bound
+#print axioms ReduceIt.KennellyCube.tau_bitlength_bound
+
+#check @ReduceIt.KennellyCube.pureCubeZipper_k5
+#print axioms ReduceIt.KennellyCube.pureCubeZipper_k5
+
+-- Sharpened Electroid c = 1 Bound & Exact Extremal R = 1/2 Lower Bound
+#check @ReduceIt.ElectroidK6C1.electroid_k6_c1
+#print axioms ReduceIt.ElectroidK6C1.electroid_k6_c1
+
+#check @ReduceIt.ElectroidK6C1.electroid_k6_c1_geom
+#print axioms ReduceIt.ElectroidK6C1.electroid_k6_c1_geom
+
+#check @ReduceIt.ElectroidK6C1.krs_conductance_bound_c1
+#print axioms ReduceIt.ElectroidK6C1.krs_conductance_bound_c1
+
+#check @ReduceIt.ElectroidK6C1.planar_k33_crossing_achieves_half
+#print axioms ReduceIt.ElectroidK6C1.planar_k33_crossing_achieves_half
+
+-- 6D φ³ Feynman-Period Δ-YY Equivalence Classes (Jeffries–Yeats)
+#check @ReduceIt.FeynmanDeltaYY.MGraph.doubled_cubic_girth_le_5_infinite
+#print axioms ReduceIt.FeynmanDeltaYY.MGraph.doubled_cubic_girth_le_5_infinite
+
+#check @ReduceIt.FeynmanDeltaYY.MGraph.doubled_cubic_simple_iff
+#print axioms ReduceIt.FeynmanDeltaYY.MGraph.doubled_cubic_simple_iff
+
+#check @ReduceIt.FeynmanDeltaYY.MGraph.conjecture_4_8_girth_ge_7
+#print axioms ReduceIt.FeynmanDeltaYY.MGraph.conjecture_4_8_girth_ge_7
+
+#check @ReduceIt.FeynmanDeltaYY.MGraph.sharp_disproof_n11
+#print axioms ReduceIt.FeynmanDeltaYY.MGraph.sharp_disproof_n11
+
+-- Treewidth Asymmetry, Treewidth-3 Preservation, & Lune Potential
+#check @TreewidthLune.tw_le_of_deltaY
+#print axioms TreewidthLune.tw_le_of_deltaY
+
+#check @TreewidthLune.tw_le_of_yDelta
+#print axioms TreewidthLune.tw_le_of_yDelta
+
+#check @TreewidthLune.tw3_exact_reduction
+#print axioms TreewidthLune.tw3_exact_reduction
+
+#check @TreewidthLune.dist_SP_lune_lower_bound
+#print axioms TreewidthLune.dist_SP_lune_lower_bound
+
+-- Optimal Y-Δ Sequence Complexity: Minor-Monotonicity, Greedy-SP, Zipper Z_n, Prism_3
+#check @ReduceIt.OptimalYDelta.canReduceIn_of_isMinor
+#print axioms ReduceIt.OptimalYDelta.canReduceIn_of_isMinor
+
+#check @ReduceIt.OptimalYDelta.sp_step_preserves_opt
+#print axioms ReduceIt.OptimalYDelta.sp_step_preserves_opt
+
+#check @ReduceIt.OptimalYDelta.zipperGraph_L_le_2
+#print axioms ReduceIt.OptimalYDelta.zipperGraph_L_le_2
+
+#check @ReduceIt.OptimalYDelta.prism3_canReduceIn_2
+#print axioms ReduceIt.OptimalYDelta.prism3_canReduceIn_2
+
+#check @ReduceIt.OptimalYDelta.prism3_not_pureYD_2
+#print axioms ReduceIt.OptimalYDelta.prism3_not_pureYD_2

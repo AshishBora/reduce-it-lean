@@ -1,0 +1,35 @@
+name: Lean 4 Build & Axiom Audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan & Lean 4 toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Build entire library (0 errors, 0 warnings)
+        run: lake build
+
+      - name: Verify zero sorry / axiom declarations in source
+        run: |
+          if grep -rnE '\b(sorry|admit)\b' ReduceIt/; then
+            echo "ERROR: Found sorry/admit in ReduceIt/"
+            exit 1
+          fi
+
+      - name: Run Statements.lean axiom audit
+        run: |
+          lake env lean Statements.lean | tee audit.log
+          if grep -E '(sorryAx|ofReduceBool|trustCompiler)' audit.log; then
+            echo "ERROR: Non-standard axiom detected!"
+            exit 1
+          fi

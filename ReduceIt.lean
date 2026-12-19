@@ -19,3 +19,9 @@ import ReduceIt.ElectroidK5Universal
 import ReduceIt.ElectroidK6Sharp
 import ReduceIt.ElectroidKrs
 import ReduceIt.ApexThreshold
+import ReduceIt.C3xCqDichotomy
+import ReduceIt.KennellyCube
+import ReduceIt.ElectroidK6C1
+import ReduceIt.FeynmanDeltaYY
+import ReduceIt.TreewidthLune
+import ReduceIt.OptimalYDelta
