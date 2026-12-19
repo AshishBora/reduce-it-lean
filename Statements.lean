@@ -215,3 +215,58 @@ to verify zero `sorry`s and standard Lean 4 axioms only (`[propext, Classical.ch
 
 #check @ReduceIt.OptimalYDelta.prism3_not_pureYD_2
 #print axioms ReduceIt.OptimalYDelta.prism3_not_pureYD_2
+
+-- Exact Sharp Constant c* = 1/2 (c*_geo = 1) via Quantitative Hanani-Tutte
+#check @ReduceIt.ElectroidK6Half.sevenQuads_injective
+#print axioms ReduceIt.ElectroidK6Half.sevenQuads_injective
+
+#check @ReduceIt.ElectroidK6Half.facet_lemma
+#print axioms ReduceIt.ElectroidK6Half.facet_lemma
+
+#check @ReduceIt.ElectroidK6Half.quantitative_hanani_tutte
+#print axioms ReduceIt.ElectroidK6Half.quantitative_hanani_tutte
+
+#check @ReduceIt.ElectroidK6Half.sharp_master_cross_ratio_and_half
+#print axioms ReduceIt.ElectroidK6Half.sharp_master_cross_ratio_and_half
+
+-- 6D φ³ Feynman Δ-YY: Exact Finiteness Dichotomy, Conj. 4.8 (Girth ≥ 6), & Sharp Girth-3/4 Disproofs
+#check @ReduceIt.FeynmanGirth6.finiteness_dichotomy
+#print axioms ReduceIt.FeynmanGirth6.finiteness_dichotomy
+
+#check @ReduceIt.FeynmanGirth6.conjecture_4_8_girth_ge_6
+#print axioms ReduceIt.FeynmanGirth6.conjecture_4_8_girth_ge_6
+
+#check @ReduceIt.FeynmanGirth6.disproof_conj_4_8_girth_3
+#print axioms ReduceIt.FeynmanGirth6.disproof_conj_4_8_girth_3
+
+#check @ReduceIt.FeynmanGirth6.disproof_conj_4_8_girth_4
+#print axioms ReduceIt.FeynmanGirth6.disproof_conj_4_8_girth_4
+
+-- Embedding-Free Unrestricted Bounds: PureYD ⇔ tw ≤ 3, Exact Wheels, & Ω(n) Grid Bound
+#check @ReduceIt.UnrestrictedBounds.pureYD_reducible_iff_tw_le_3
+#print axioms ReduceIt.UnrestrictedBounds.pureYD_reducible_iff_tw_le_3
+
+#check @ReduceIt.UnrestrictedBounds.deltay_count_ge_tw_sub_3
+#print axioms ReduceIt.UnrestrictedBounds.deltay_count_ge_tw_sub_3
+
+#check @ReduceIt.UnrestrictedBounds.wheelGraph_L_le
+#print axioms ReduceIt.UnrestrictedBounds.wheelGraph_L_le
+
+#check @ReduceIt.UnrestrictedBounds.wheelGraph_L_ge
+#print axioms ReduceIt.UnrestrictedBounds.wheelGraph_L_ge
+
+#check @ReduceIt.UnrestrictedBounds.gridGraph_L_ge
+#print axioms ReduceIt.UnrestrictedBounds.gridGraph_L_ge
+
+-- Complete Representativity-2 Toroidal Y-Δ-Y Completeness (26-State Automaton)
+#check @ReduceIt.TorusRep2Complete.all_78_transitions_valid
+#print axioms ReduceIt.TorusRep2Complete.all_78_transitions_valid
+
+#check @ReduceIt.TorusRep2Complete.all_braids_reduce_to_26_states
+#print axioms ReduceIt.TorusRep2Complete.all_braids_reduce_to_26_states
+
+#check @ReduceIt.TorusRep2Complete.rep2_t4_k_ge_4_has_K44e_minor
+#print axioms ReduceIt.TorusRep2Complete.rep2_t4_k_ge_4_has_K44e_minor
+
+#check @ReduceIt.TorusRep2Complete.rep2_t4_complete
+#print axioms ReduceIt.TorusRep2Complete.rep2_t4_complete

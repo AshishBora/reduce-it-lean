@@ -25,3 +25,7 @@ import ReduceIt.ElectroidK6C1
 import ReduceIt.FeynmanDeltaYY
 import ReduceIt.TreewidthLune
 import ReduceIt.OptimalYDelta
+import ReduceIt.ElectroidK6Half
+import ReduceIt.FeynmanGirth6
+import ReduceIt.UnrestrictedBounds
+import ReduceIt.TorusRep2Complete
