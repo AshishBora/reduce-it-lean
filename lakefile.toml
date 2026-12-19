@@ -1,0 +1,6 @@
+name = "reduce-it-lean"
+version = "0.1.0"
+defaultTargets = ["ReduceIt"]
+
+[[lean_lib]]
+name = "ReduceIt"

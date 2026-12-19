@@ -1,0 +1,145 @@
+/-
+Copyright (c) 2026 Ashish Bora. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Ashish Bora
+-/
+import ReduceIt
+
+/-!
+# Semantic-Fidelity & Axiom Audit (`Statements.lean`)
+
+Prints the exact Lean 4 type signatures (`#check`) and axiom dependencies (`#print axioms`) of
+every headline theorem in `reduce-it-lean`. Run `lake env lean Statements.lean` (executed in CI)
+to verify zero `sorry`s and standard Lean 4 axioms only (`[propext, Classical.choice, Quot.sound]`).
+-/
+
+-- Paper 1: Sharp Planarity Threshold for Electrical Networks (k = 5 & k = 6)
+#check @ReduceIt.ElectroidK5.star5_schur_energy_eq
+#print axioms ReduceIt.ElectroidK5.star5_schur_energy_eq
+
+#check @ReduceIt.ElectroidK5.k25_escapes_all_circular_planar_cones
+#print axioms ReduceIt.ElectroidK5.k25_escapes_all_circular_planar_cones
+
+#check @ReduceIt.ElectroidK5Universal.octahedronMap_planar
+#print axioms ReduceIt.ElectroidK5Universal.octahedronMap_planar
+
+#check @ReduceIt.ElectroidK5Universal.electroid_k5_universal_planar_realizability
+#print axioms ReduceIt.ElectroidK5Universal.electroid_k5_universal_planar_realizability
+
+#check @ReduceIt.ElectroidK6.discrete_max_principle
+#print axioms ReduceIt.ElectroidK6.discrete_max_principle
+
+#check @ReduceIt.ElectroidK6.exists_harmonic_extension
+#print axioms ReduceIt.ElectroidK6.exists_harmonic_extension
+
+#check @ReduceIt.ElectroidK6.harmonic_separation_or_k33_minor
+#print axioms ReduceIt.ElectroidK6.harmonic_separation_or_k33_minor
+
+#check @ReduceIt.ElectroidK6.k33_free_conductance_bound
+#print axioms ReduceIt.ElectroidK6.k33_free_conductance_bound
+
+#check @ReduceIt.ElectroidK6.k33_free_conductance_bound_six
+#print axioms ReduceIt.ElectroidK6.k33_free_conductance_bound_six
+
+#check @ReduceIt.ElectroidK6Sharp.k33_free_conductance_bound_sharp
+#print axioms ReduceIt.ElectroidK6Sharp.k33_free_conductance_bound_sharp
+
+#check @ReduceIt.ElectroidK6Sharp.k33_free_conductance_bound_five_halves
+#print axioms ReduceIt.ElectroidK6Sharp.k33_free_conductance_bound_five_halves
+
+#check @ReduceIt.ElectroidK6Sharp.k33_free_conductance_bound_one_plus_sqrt2
+#print axioms ReduceIt.ElectroidK6Sharp.k33_free_conductance_bound_one_plus_sqrt2
+
+#check @ReduceIt.ElectroidKrs.krs_free_conductance_bound_local
+#print axioms ReduceIt.ElectroidKrs.krs_free_conductance_bound_local
+
+#check @ReduceIt.ElectroidKrs.krs_free_conductance_bound_sharp
+#print axioms ReduceIt.ElectroidKrs.krs_free_conductance_bound_sharp
+
+#check @ReduceIt.ElectroidKrs.krs_free_conductance_bound_five_halves
+#print axioms ReduceIt.ElectroidKrs.krs_free_conductance_bound_five_halves
+
+#check @ReduceIt.ElectroidKrs.krs_free_conductance_bound_one_plus_sqrt2
+#print axioms ReduceIt.ElectroidKrs.krs_free_conductance_bound_one_plus_sqrt2
+
+-- Paper 2: Mod-2 / ZX Pauli-Y Reductions & Ancilla Unlocking Number u(G)
+#check @ReduceIt.ZXMod2.k6_not_mod2_reducible
+#print axioms ReduceIt.ZXMod2.k6_not_mod2_reducible
+
+#check @ReduceIt.ZXMod2.k6_ancilla_unlockable_1
+#print axioms ReduceIt.ZXMod2.k6_ancilla_unlockable_1
+
+#check @ReduceIt.ZXMod2.k33_plus_e_non_confluent
+#print axioms ReduceIt.ZXMod2.k33_plus_e_non_confluent
+
+#check @ReduceIt.ZXMod2.girth5_not_mod2_reducible
+#print axioms ReduceIt.ZXMod2.girth5_not_mod2_reducible
+
+#check @ReduceIt.ZXMod2.triangleFree_minDeg4_not_unlockable_1
+#print axioms ReduceIt.ZXMod2.triangleFree_minDeg4_not_unlockable_1
+
+#check @ReduceIt.ZXMod2.edge_potential_lower_bound
+#print axioms ReduceIt.ZXMod2.edge_potential_lower_bound
+
+#check @ReduceIt.ZXMod2.maxcut_potential_lower_bound
+#print axioms ReduceIt.ZXMod2.maxcut_potential_lower_bound
+
+-- Toroidal Frozen & Representativity-2 Obstruction Theory
+#check @ReduceIt.CombMap.isConnectedPlaneMap_has_step
+#print axioms ReduceIt.CombMap.isConnectedPlaneMap_has_step
+
+#check @ReduceIt.CombMap.isRP2Map_has_step
+#print axioms ReduceIt.CombMap.isRP2Map_has_step
+
+#check @ReduceIt.CombMap.isTorusMap_frozen_4reg_quad
+#print axioms ReduceIt.CombMap.isTorusMap_frozen_4reg_quad
+
+#check @ReduceIt.ToroidalFrozen.toroidal_lattice_collapse
+#print axioms ReduceIt.ToroidalFrozen.toroidal_lattice_collapse
+
+#check @ReduceIt.TorusRep2.crown10_three_common_neighbors
+#print axioms ReduceIt.TorusRep2.crown10_three_common_neighbors
+
+#check @ReduceIt.TorusRep2.crown10_two_quads_share_path
+#print axioms ReduceIt.TorusRep2.crown10_two_quads_share_path
+
+#check @ReduceIt.TorusRep2.crown10_deleteVertex_nonplanar
+#print axioms ReduceIt.TorusRep2.crown10_deleteVertex_nonplanar
+
+#check @ReduceIt.KleinFrozen.no_bipartite_klein_quad_10
+#print axioms ReduceIt.KleinFrozen.no_bipartite_klein_quad_10
+
+#check @ReduceIt.KleinFrozen.klein_collapse
+#print axioms ReduceIt.KleinFrozen.klein_collapse
+
+#check @ReduceIt.KleinFrozen.all_klein_bases_contain_K331
+#print axioms ReduceIt.KleinFrozen.all_klein_bases_contain_K331
+
+-- Classical Foundations (Tiers 1–4)
+#check @ReduceIt.isYDeltaReducible_of_isMinor
+#print axioms ReduceIt.isYDeltaReducible_of_isMinor
+
+#check @ReduceIt.not_reducible_of_petersenFamily_minor
+#print axioms ReduceIt.not_reducible_of_petersenFamily_minor
+
+#check @ReduceIt.MedialGraph.epifanov_medial_reducible
+#print axioms ReduceIt.MedialGraph.epifanov_medial_reducible
+
+#check @ReduceIt.Tier4.not_reducible_of_crown10_minor
+#print axioms ReduceIt.Tier4.not_reducible_of_crown10_minor
+
+-- Exact 1-Apex Planar Non-Reducibility Thresholds (d*_frozen = 8, d* = 4)
+#check @ReduceIt.ApexThreshold.frozen_one_apex_deg_ge_8
+#print axioms ReduceIt.ApexThreshold.frozen_one_apex_deg_ge_8
+
+#check @ReduceIt.ApexThreshold.frozen_one_apex_verts_ge_15
+#print axioms ReduceIt.ApexThreshold.frozen_one_apex_verts_ge_15
+
+#check @ReduceIt.ApexThreshold.g15_not_reducible
+#print axioms ReduceIt.ApexThreshold.g15_not_reducible
+
+#check @ReduceIt.ApexThreshold.g19_not_reducible
+#print axioms ReduceIt.ApexThreshold.g19_not_reducible
+
+#check @ReduceIt.ApexThreshold.h4Map_planar
+#print axioms ReduceIt.ApexThreshold.h4Map_planar
