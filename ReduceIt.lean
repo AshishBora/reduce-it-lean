@@ -34,3 +34,4 @@ import ReduceIt.ZXMod2Planar
 import ReduceIt.UnrestrictedExact
 import ReduceIt.ElectroidSurface
 import ReduceIt.TorusRep3HighK
+import ReduceIt.TorusRep3Complete

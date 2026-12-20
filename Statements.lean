@@ -335,3 +335,16 @@ to verify zero `sorry`s and standard Lean 4 axioms only (`[propext, Classical.ch
 
 #check @ReduceIt.TorusRep3HighK.rep3_t6_k_ge_3_complete
 #print axioms ReduceIt.TorusRep3HighK.rep3_t6_k_ge_3_complete
+
+-- Full Toroidal Y-Δ / Δ-Y Classification: Formally Verified Lean 4 Certificate Checker (k ∈ {0,1,2}, all shifts)
+#check @ReduceIt.TorusRep3Complete.hasToroidalForbiddenMinor_ydeltaStep_iff
+#print axioms ReduceIt.TorusRep3Complete.hasToroidalForbiddenMinor_ydeltaStep_iff
+
+#check @ReduceIt.TorusRep3Complete.glueTorus6_k0_deltaY_sound
+#print axioms ReduceIt.TorusRep3Complete.glueTorus6_k0_deltaY_sound
+
+#check @ReduceIt.TorusRep3Complete.classification_of_reflShift
+#print axioms ReduceIt.TorusRep3Complete.classification_of_reflShift
+
+#check @ReduceIt.TorusRep3Complete.checkToroidalAutomaton_sound
+#print axioms ReduceIt.TorusRep3Complete.checkToroidalAutomaton_sound
