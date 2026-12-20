@@ -29,3 +29,8 @@ import ReduceIt.ElectroidK6Half
 import ReduceIt.FeynmanGirth6
 import ReduceIt.UnrestrictedBounds
 import ReduceIt.TorusRep2Complete
+import ReduceIt.FeynmanGirth5
+import ReduceIt.ZXMod2Planar
+import ReduceIt.UnrestrictedExact
+import ReduceIt.ElectroidSurface
+import ReduceIt.TorusRep3HighK

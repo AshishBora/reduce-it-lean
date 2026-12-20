@@ -270,3 +270,68 @@ to verify zero `sorry`s and standard Lean 4 axioms only (`[propext, Classical.ch
 
 #check @ReduceIt.TorusRep2Complete.rep2_t4_complete
 #print axioms ReduceIt.TorusRep2Complete.rep2_t4_complete
+
+-- 6D φ³ Feynman Δ-YY: Essential 8-Edge-Connectivity, Strict Girth-4 Disproofs, & Girth-6 Sharpness
+#check @ReduceIt.FeynmanGirth5.ess8_invariant
+#print axioms ReduceIt.FeynmanGirth5.ess8_invariant
+
+#check @ReduceIt.FeynmanGirth5.strict_disproof_conj_4_8_girth_4
+#print axioms ReduceIt.FeynmanGirth5.strict_disproof_conj_4_8_girth_4
+
+#check @ReduceIt.FeynmanGirth5.strict_disproof_conj_4_8_girth_4_prism5
+#print axioms ReduceIt.FeynmanGirth5.strict_disproof_conj_4_8_girth_4_prism5
+
+#check @ReduceIt.FeynmanGirth5.petersen_equiv_bipartite_12
+#print axioms ReduceIt.FeynmanGirth5.petersen_equiv_bipartite_12
+
+-- Planar & 3-Connected Maximal Planar Triangulation Θ(n) Ancilla Unlocking
+#check @ReduceIt.ZXMod2Planar.block_packing_lower_bound
+#print axioms ReduceIt.ZXMod2Planar.block_packing_lower_bound
+
+#check @ReduceIt.ZXMod2Planar.triangulation_gadget_linear_lower_bound
+#print axioms ReduceIt.ZXMod2Planar.triangulation_gadget_linear_lower_bound
+
+#check @ReduceIt.ZXMod2Planar.triangulatedGadgetGraph_numEdges
+#print axioms ReduceIt.ZXMod2Planar.triangulatedGadgetGraph_numEdges
+
+#check @ReduceIt.ZXMod2Planar.dodecahedron_ancilla_unlockable_1
+#print axioms ReduceIt.ZXMod2Planar.dodecahedron_ancilla_unlockable_1
+
+-- Unrestricted Exact Bounds & General Leaf-Free tw ≤ k Edge-Deletion
+#check @ReduceIt.UnrestrictedExact.deg4_disjoint_edges_strict_tw_drop
+#print axioms ReduceIt.UnrestrictedExact.deg4_disjoint_edges_strict_tw_drop
+
+#check @ReduceIt.UnrestrictedExact.grid3k_L_le
+#print axioms ReduceIt.UnrestrictedExact.grid3k_L_le
+
+#check @ReduceIt.UnrestrictedExact.prism_L_le
+#print axioms ReduceIt.UnrestrictedExact.prism_L_le
+
+#check @ReduceIt.UnrestrictedExact.tw2_edge_L2_zero
+#print axioms ReduceIt.UnrestrictedExact.tw2_edge_L2_zero
+
+-- Higher-Genus & Planar K_{r,s} Electroids: Θ(1/(rs)) Dichotomy, RP² Cover Lift, & Z₂ Hanani–Tutte
+#check @ReduceIt.ElectroidSurface.planar_krs_master_cross_ratio
+#print axioms ReduceIt.ElectroidSurface.planar_krs_master_cross_ratio
+
+#check @ReduceIt.ElectroidSurface.krs_hub_no_krs_minor
+#print axioms ReduceIt.ElectroidSurface.krs_hub_no_krs_minor
+
+#check @ReduceIt.ElectroidSurface.rp2_covering_space_lift_k39
+#print axioms ReduceIt.ElectroidSurface.rp2_covering_space_lift_k39
+
+#check @ReduceIt.ElectroidSurface.rp2_hanani_tutte_k35_ge_3
+#print axioms ReduceIt.ElectroidSurface.rp2_hanani_tutte_k35_ge_3
+
+-- Representativity-3 Toroidal Completeness (t = 6, k ≥ 3) & K_{5,5}-M YΔY-Invariance
+#check @ReduceIt.TorusRep3HighK.k55m_minor_ydeltaStep_iff
+#print axioms ReduceIt.TorusRep3HighK.k55m_minor_ydeltaStep_iff
+
+#check @ReduceIt.TorusRep3HighK.bExact_k_ge_4_not_reducible
+#print axioms ReduceIt.TorusRep3HighK.bExact_k_ge_4_not_reducible
+
+#check @ReduceIt.TorusRep3HighK.bExact_k3_reducible
+#print axioms ReduceIt.TorusRep3HighK.bExact_k3_reducible
+
+#check @ReduceIt.TorusRep3HighK.rep3_t6_k_ge_3_complete
+#print axioms ReduceIt.TorusRep3HighK.rep3_t6_k_ge_3_complete
