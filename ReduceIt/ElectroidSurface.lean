@@ -1859,6 +1859,21 @@ $t = \lceil s/4 \rceil = (s + 3) / 4 \ge 3$) satisfying:
 
 4-class pigeonhole on $\{+, -\}^3 / \{\pm 1\}$ + `planar_krs_master_cross_ratio` proves:
 $$r(r-1)\, t(t-1)\, m^2 \;\le\; 144\, S_A S_B.$$ -/
+private theorem half_nonneg {K : Type u} [Lean.Grind.Field K] [LE K] [LT K]
+    [Lean.Grind.LinearOrder K] [Lean.Grind.OrderedRing K]
+    {m : K} (hm : 0 ≤ m) : (0 : K) ≤ m / 2 := by
+  have h01 : (0 : K) < 1 := Lean.Grind.OrderedRing.zero_lt_one
+  have h2pos : (0 : K) < 2 := by grind
+  have h2ne : (2 : K) ≠ 0 := by grind
+  have hmul : 2 * (m / 2) = m := by
+    rw [Lean.Grind.Field.div_eq_mul_inv]
+    calc
+      2 * (m * 2⁻¹) = (2 * 2⁻¹) * m := by grind
+      _ = 1 * m := by rw [Lean.Grind.Field.mul_inv_cancel h2ne]
+      _ = m := by grind
+  apply le_of_mul_le_mul_left h2pos
+  rw [hmul]; grind
+
 theorem rp2_covering_space_lift
     {K : Type u} [Lean.Grind.Field K] [LE K] [LT K]
     [Lean.Grind.LinearOrder K] [Lean.Grind.OrderedRing K]
@@ -1868,9 +1883,11 @@ theorem rp2_covering_space_lift
     (hNonneg : ∀ p q, p ≠ q → 0 ≤ Ctilde p q)
     (hDeck : ∀ x y σ₁ σ₂, Ctilde (x, σ₁) (y, σ₂) = Ctilde (x, !σ₁) (y, !σ₂))
     (m : K)
+    (hm : 0 ≤ m)
     (hBip : ∀ (a : Fin r) (b : Fin s),
       m ≤ Ctilde (inlA a, false) (inrB b, false) + Ctilde (inlA a, false) (inrB b, true))
     (hCoverK33 : ∀ (fA : Fin 3 → Fin r × Bool) (fB : Fin 3 → Fin s × Bool) (m' : K),
+      0 ≤ m' →
       (∀ i j, i ≠ j → (fA i).1 ≠ (fA j).1) →
       (∀ i j, i ≠ j → (fB i).1 ≠ (fB j).1) →
       (∀ i j, m' ≤ Ctilde (inlA (fA i).1, (fA i).2) (inrB (fB j).1, (fB j).2)) →
@@ -2090,7 +2107,7 @@ theorem rp2_covering_space_lift
           | ⟨2, _⟩, ⟨0, _⟩ => exact fun h => by have := congrArg Fin.val (hbVec_inj j₃ j₁ h); omega
           | ⟨2, _⟩, ⟨1, _⟩ => exact fun h => by have := congrArg Fin.val (hbVec_inj j₃ j₂ h); omega
           | ⟨2, _⟩, ⟨2, _⟩ => exact absurd rfl hpq
-        have hK := hCoverK33 fA' fB' (m / 2) hfA'_inj hfB'_inj (fun p q => by
+        have hK := hCoverK33 fA' fB' (m / 2) (half_nonneg hm) hfA'_inj hfB'_inj (fun p q => by
           have hli : ∀ i : Fin 3, liftPt (inlA i) = (inlA (aVec i), sA i) := fun i => by
             dsimp only [liftPt, inlA]; simp [i.isLt]
           have hlj : ∀ j : Fin t, liftPt (inrB j) = (inrB (bVec j), sB j) := fun j => by
@@ -2259,9 +2276,11 @@ theorem rp2_covering_space_lift_k39
     (hNonneg : ∀ p q, p ≠ q → 0 ≤ Ctilde p q)
     (hDeck : ∀ x y σ₁ σ₂, Ctilde (x, σ₁) (y, σ₂) = Ctilde (x, !σ₁) (y, !σ₂))
     (m : K)
+    (hm : 0 ≤ m)
     (hBip : ∀ (a : Fin 3) (b : Fin 9),
       m ≤ Ctilde (inlA a, false) (inrB b, false) + Ctilde (inlA a, false) (inrB b, true))
     (hCoverK33 : ∀ (fA : Fin 3 → Fin 3 × Bool) (fB : Fin 3 → Fin 9 × Bool) (m' : K),
+      0 ≤ m' →
       (∀ i j, i ≠ j → (fA i).1 ≠ (fA j).1) →
       (∀ i j, i ≠ j → (fB i).1 ≠ (fB j).1) →
       (∀ i j, m' ≤ Ctilde (inlA (fA i).1, (fA i).2) (inrB (fB j).1, (fB j).2)) →
@@ -2277,7 +2296,7 @@ theorem rp2_covering_space_lift_k39
     m * m ≤ 4 * sumA C * sumB C ∧ m ≤ sumA C + sumB C := by
   intro C
   have hMain := rp2_covering_space_lift (Nat.le_refl 3) (Nat.le_refl 9)
-    Ctilde hSymm hNonneg hDeck m hBip hCoverK33
+    Ctilde hSymm hNonneg hDeck m hm hBip hCoverK33
   change (natK (K := K) 3 * (natK 3 - 1) * natK 3 * (natK 3 - 1)) * (m * m) ≤
       144 * sumA C * sumB C at hMain
   rw [natK_three] at hMain
