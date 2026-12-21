@@ -35,3 +35,6 @@ import ReduceIt.UnrestrictedExact
 import ReduceIt.ElectroidSurface
 import ReduceIt.TorusRep3HighK
 import ReduceIt.TorusRep3Complete
+import ReduceIt.SlantedGridExact
+import ReduceIt.ElectroidHigherGenus
+import ReduceIt.FeynmanLegendre

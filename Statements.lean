@@ -348,3 +348,99 @@ to verify zero `sorry`s and standard Lean 4 axioms only (`[propext, Classical.ch
 
 #check @ReduceIt.TorusRep3Complete.checkToroidalAutomaton_sound
 #print axioms ReduceIt.TorusRep3Complete.checkToroidalAutomaton_sound
+
+-- Exact Unrestricted Y-Δ / Δ-Y Reduction Length L_unrest(G_{3 × k}) = 2k - 4 (∀ k ≥ 3) & tw ≤ 4 Structural Results
+#check @ReduceIt.SlantedGridExact.slantedGrid_not_canReduceIn_zero
+#print axioms ReduceIt.SlantedGridExact.slantedGrid_not_canReduceIn_zero
+
+#check @ReduceIt.SlantedGridExact.spSlantedGrid_yDelta_closure
+#print axioms ReduceIt.SlantedGridExact.spSlantedGrid_yDelta_closure
+
+#check @ReduceIt.SlantedGridExact.spSlantedGrid_deltaY_closure
+#print axioms ReduceIt.SlantedGridExact.spSlantedGrid_deltaY_closure
+
+#check @ReduceIt.SlantedGridExact.slantedGrid_L_ge
+#print axioms ReduceIt.SlantedGridExact.slantedGrid_L_ge
+
+#check @ReduceIt.SlantedGridExact.grid3k_L_ge
+#print axioms ReduceIt.SlantedGridExact.grid3k_L_ge
+
+#check @ReduceIt.SlantedGridExact.grid3k_L_eq
+#print axioms ReduceIt.SlantedGridExact.grid3k_L_eq
+
+#check @ReduceIt.SlantedGridExact.grid3k_not_canReduceIn_pred
+#print axioms ReduceIt.SlantedGridExact.grid3k_not_canReduceIn_pred
+
+#check @ReduceIt.SlantedGridExact.k44_tw_le_4
+#print axioms ReduceIt.SlantedGridExact.k44_tw_le_4
+
+#check @ReduceIt.SlantedGridExact.k44_frozen
+#print axioms ReduceIt.SlantedGridExact.k44_frozen
+
+#check @ReduceIt.SlantedGridExact.deg4_leaf_bag_edge_flip
+#print axioms ReduceIt.SlantedGridExact.deg4_leaf_bag_edge_flip
+
+-- Higher-Genus Quantitative Hanani–Tutte (Zero Covering-Space Loss), Symplectic-Rank Genus Threshold, & Flipped Maps
+#check @ReduceIt.ElectroidHigherGenus.surface_homology_conditioned_ht
+#print axioms ReduceIt.ElectroidHigherGenus.surface_homology_conditioned_ht
+
+#check @ReduceIt.ElectroidHigherGenus.rp2_k3s_exact_odd_count
+#print axioms ReduceIt.ElectroidHigherGenus.rp2_k3s_exact_odd_count
+
+#check @ReduceIt.ElectroidHigherGenus.rp2_k35_direct_bound
+#print axioms ReduceIt.ElectroidHigherGenus.rp2_k35_direct_bound
+
+#check @ReduceIt.ElectroidHigherGenus.rp2_k36_direct_bound
+#print axioms ReduceIt.ElectroidHigherGenus.rp2_k36_direct_bound
+
+#check @ReduceIt.ElectroidHigherGenus.symplectic_rank_genus_threshold_strong
+#print axioms ReduceIt.ElectroidHigherGenus.symplectic_rank_genus_threshold_strong
+
+#check @ReduceIt.ElectroidHigherGenus.universal_genus_master_bound
+#print axioms ReduceIt.ElectroidHigherGenus.universal_genus_master_bound
+
+#check @ReduceIt.ElectroidHigherGenus.torus_k45_even_exists
+#print axioms ReduceIt.ElectroidHigherGenus.torus_k45_even_exists
+
+#check @ReduceIt.ElectroidHigherGenus.torus_k37_min_odd_ge_5
+#print axioms ReduceIt.ElectroidHigherGenus.torus_k37_min_odd_ge_5
+
+#check @ReduceIt.ElectroidHigherGenus.torus_k37_direct_bound
+#print axioms ReduceIt.ElectroidHigherGenus.torus_k37_direct_bound
+
+#check @ReduceIt.ElectroidHigherGenus.k7RP2FlipMap_verified
+#print axioms ReduceIt.ElectroidHigherGenus.k7RP2FlipMap_verified
+
+#check @ReduceIt.ElectroidHigherGenus.k8T2FlipMap_verified
+#print axioms ReduceIt.ElectroidHigherGenus.k8T2FlipMap_verified
+
+-- 3D Legendre–Kirchhoff Invariant Λ_p(G) (∀ odd primes p), Local YY-Δ Invariance mod p², & Conjecture 4.8 Separations
+#check @ReduceIt.FeynmanLegendre.p_dvd_legendre_sum
+#print axioms ReduceIt.FeynmanLegendre.p_dvd_legendre_sum
+
+#check @ReduceIt.FeynmanLegendre.legendre_sum_K3_triple
+#print axioms ReduceIt.FeynmanLegendre.legendre_sum_K3_triple
+
+#check @ReduceIt.FeynmanLegendre.lambda_K3_triple
+#print axioms ReduceIt.FeynmanLegendre.lambda_K3_triple
+
+#check @ReduceIt.FeynmanLegendre.local_yyDelta_sum_mod_p2
+#print axioms ReduceIt.FeynmanLegendre.local_yyDelta_sum_mod_p2
+
+#check @ReduceIt.FeynmanLegendre.yyDelta_legendre_sum_mod_p2
+#print axioms ReduceIt.FeynmanLegendre.yyDelta_legendre_sum_mod_p2
+
+#check @ReduceIt.FeynmanLegendre.G4_unique_2K4
+#print axioms ReduceIt.FeynmanLegendre.G4_unique_2K4
+
+#check @ReduceIt.FeynmanLegendre.lambda_2K4
+#print axioms ReduceIt.FeynmanLegendre.lambda_2K4
+
+#check @ReduceIt.FeynmanLegendre.legendre_sum_G5_K4_p3
+#print axioms ReduceIt.FeynmanLegendre.legendre_sum_G5_K4_p3
+
+#check @ReduceIt.FeynmanLegendre.legendre_sum_G5_M8_p3
+#print axioms ReduceIt.FeynmanLegendre.legendre_sum_G5_M8_p3
+
+#check @ReduceIt.FeynmanLegendre.lambda3_separates_G5_K4_G5_M8
+#print axioms ReduceIt.FeynmanLegendre.lambda3_separates_G5_K4_G5_M8
