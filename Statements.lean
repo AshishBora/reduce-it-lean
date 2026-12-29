@@ -444,3 +444,55 @@ to verify zero `sorry`s and standard Lean 4 axioms only (`[propext, Classical.ch
 
 #check @ReduceIt.FeynmanLegendre.lambda3_separates_G5_K4_G5_M8
 #print axioms ReduceIt.FeynmanLegendre.lambda3_separates_G5_K4_G5_M8
+
+-- Treewidth, Rank-Width, Local Complementation / Edge Pivoting, & Exact 1/2 m² Asymptotics for Mod-2 Pauli-Y Ancilla Unlocking
+#check @ReduceIt.ZXMod2Treewidth.mod2_dominated_by_chordal
+#print axioms ReduceIt.ZXMod2Treewidth.mod2_dominated_by_chordal
+
+#check @ReduceIt.ZXMod2Treewidth.elimWidth3_mod2Reducible
+#print axioms ReduceIt.ZXMod2Treewidth.elimWidth3_mod2Reducible
+
+#check @ReduceIt.ZXMod2Treewidth.elimWidth_ancillaUnlockable
+#print axioms ReduceIt.ZXMod2Treewidth.elimWidth_ancillaUnlockable
+
+#check @ReduceIt.ZXMod2Treewidth.universal_quad_ancilla_bound
+#print axioms ReduceIt.ZXMod2Treewidth.universal_quad_ancilla_bound
+
+#check @ReduceIt.ZXMod2Treewidth.star_localComp_complete
+#print axioms ReduceIt.ZXMod2Treewidth.star_localComp_complete
+
+#check @ReduceIt.ZXMod2Treewidth.starGraph_mod2Reducible
+#print axioms ReduceIt.ZXMod2Treewidth.starGraph_mod2Reducible
+
+#check @ReduceIt.ZXMod2Treewidth.completeGraph_ancilla_lower
+#print axioms ReduceIt.ZXMod2Treewidth.completeGraph_ancilla_lower
+
+#check @ReduceIt.ZXMod2Treewidth.completeGraph_ancilla_upper
+#print axioms ReduceIt.ZXMod2Treewidth.completeGraph_ancilla_upper
+
+#check @ReduceIt.ZXMod2Treewidth.doubleStar_pivot_completeBipartite
+#print axioms ReduceIt.ZXMod2Treewidth.doubleStar_pivot_completeBipartite
+
+#check @ReduceIt.ZXMod2Treewidth.doubleStar_mod2Reducible
+#print axioms ReduceIt.ZXMod2Treewidth.doubleStar_mod2Reducible
+
+#check @ReduceIt.ZXMod2Treewidth.completeBipartite_ancilla_lower
+#print axioms ReduceIt.ZXMod2Treewidth.completeBipartite_ancilla_lower
+
+#check @ReduceIt.ZXMod2Treewidth.completeBipartite_ancilla_upper
+#print axioms ReduceIt.ZXMod2Treewidth.completeBipartite_ancilla_upper
+
+#check @ReduceIt.ZXMod2Treewidth.k33_elimWidth3
+#print axioms ReduceIt.ZXMod2Treewidth.k33_elimWidth3
+
+#check @ReduceIt.ZXMod2Treewidth.k33_mod2Reducible
+#print axioms ReduceIt.ZXMod2Treewidth.k33_mod2Reducible
+
+#check @ReduceIt.ZXMod2Treewidth.octaChain_elimWidth4
+#print axioms ReduceIt.ZXMod2Treewidth.octaChain_elimWidth4
+
+#check @ReduceIt.ZXMod2Treewidth.octaChain_ancilla_upper
+#print axioms ReduceIt.ZXMod2Treewidth.octaChain_ancilla_upper
+
+#check @ReduceIt.ZXMod2Treewidth.reduceStep_eq_f2_schur
+#print axioms ReduceIt.ZXMod2Treewidth.reduceStep_eq_f2_schur

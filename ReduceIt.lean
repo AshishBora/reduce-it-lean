@@ -38,3 +38,4 @@ import ReduceIt.TorusRep3Complete
 import ReduceIt.SlantedGridExact
 import ReduceIt.ElectroidHigherGenus
 import ReduceIt.FeynmanLegendre
+import ReduceIt.ZXMod2Treewidth
